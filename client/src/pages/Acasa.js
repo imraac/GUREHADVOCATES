@@ -249,7 +249,7 @@ const Acasa = () => {
 
                       <div className="d-flex align-items-center">
                         <img
-                          src="/assets/barou.webp"
+                          src="/assets/corporate-law.jpg"
                           className="barou img-fluid mx-auto d-block rounded-2"
                           alt="Corporate and commercial legal services"
                           width="150"
@@ -293,7 +293,7 @@ const Acasa = () => {
 
                       <div className="d-flex align-items-center">
                         <img
-                          src="/assets/unpir.webp"
+                          src="/assets/Conveyancing.jpg"
                           className="unpir img-fluid mx-auto d-block rounded-2"
                           alt="Real estate and property legal services"
                           width="150"
