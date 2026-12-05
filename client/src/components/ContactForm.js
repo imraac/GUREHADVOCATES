@@ -1,8 +1,9 @@
+
 import { useState } from "react";
 import emailjs from "@emailjs/browser";
 
 const ContactForm = () => {
-  const [status, setStatus] = useState("Trimite mesaj");
+  const [status, setStatus] = useState("Send Message");
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
@@ -15,6 +16,7 @@ const ContactForm = () => {
       phone,
       message: query,
     };
+
     const serviceID = process.env.REACT_APP_SERVICE_ID;
     const templateID = process.env.REACT_APP_TEMPLATE_ID;
     const userID = process.env.REACT_APP_USER_ID;
@@ -22,10 +24,14 @@ const ContactForm = () => {
     emailjs.send(serviceID, templateID, params, userID).then(
       (response) => {
         console.log("SUCCESS!", response.status, response.text);
-        setStatus("Trimite mesaj");
-        alert("Mesajul tău a fost trimis cu succes!");
 
-        // Clear input fields after successful submission
+        setStatus("Send Message");
+
+        alert(
+          "Thank you for contacting Gureh & Company Advocates. Your enquiry has been sent successfully."
+        );
+
+        // Clear form fields after successful submission
         setName("");
         setEmail("");
         setPhone("");
@@ -33,15 +39,19 @@ const ContactForm = () => {
       },
       (error) => {
         console.log("FAILED...", error);
-        setStatus("Trimite mesaj");
-        alert("Ceva nu a mers bine. Încearcă din nou mai târziu.");
+
+        setStatus("Send Message");
+
+        alert(
+          "Something went wrong. Please try again later or contact our office directly."
+        );
       }
     );
   };
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = (e) => {
     e.preventDefault();
-    setStatus("Se trimite...");
+    setStatus("Sending...");
 
     sendMail();
   };
@@ -49,62 +59,96 @@ const ContactForm = () => {
   return (
     <div className="form-wrap p-5 mb-5">
       <div className="form-overlay"></div>
+
       <div className="contact-form text-center">
-        <p className="lead text-light">Solicită consultanță</p>
+        <p className="lead text-light">
+          Request a Consultation
+        </p>
       </div>
-      <div className="row justify-content-center ">
+
+      <div className="row justify-content-center">
         <div className="col-lg-12">
           <form onSubmit={handleSubmit}>
             <label htmlFor="name" className="form-label text-light">
-              Nume Prenume:
+              Full Name:
             </label>
+
             <input
               type="text"
               id="name"
+              name="name"
               value={name}
               onChange={(e) => setName(e.target.value)}
               className="form-control"
+              placeholder="Enter your full name"
+              autoComplete="name"
               required
             />
-            <label htmlFor="email" className="form-label text-light pt-2">
-              Adresa de e-mail:
+
+            <label
+              htmlFor="email"
+              className="form-label text-light pt-2"
+            >
+              Email Address:
             </label>
+
             <input
               type="email"
               id="email"
+              name="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               className="form-control"
+              placeholder="Enter your email address"
+              autoComplete="email"
               required
             />
-            <label htmlFor="phone" className="form-label text-light pt-2">
-              Număr de telefon:
+
+            <label
+              htmlFor="phone"
+              className="form-label text-light pt-2"
+            >
+              Phone Number:
             </label>
+
             <input
               type="tel"
               id="phone"
+              name="phone"
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               className="form-control"
+              placeholder="Enter your phone number"
+              autoComplete="tel"
               required
             />
+
             <div>
-              <label htmlFor="query" className="form-label text-light pt-2">
-                Mesajul dvs.:
+              <label
+                htmlFor="query"
+                className="form-label text-light pt-2"
+              >
+                Your Message:
               </label>
+
               <textarea
                 className="form-control"
+                id="query"
+                name="message"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                id="query"
+                placeholder="Tell us about your legal matter..."
+                rows="4"
                 required
               ></textarea>
             </div>
+
             <div className="my-4 text-center pt-2">
               <button
                 type="submit"
                 className="btn btn-outline-dark"
-                aria-label="Trimite mesaj"
+                aria-label="Send message"
+                disabled={status === "Sending..."}
               >
                 {status}
               </button>

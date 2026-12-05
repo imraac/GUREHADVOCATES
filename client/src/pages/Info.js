@@ -1,22 +1,32 @@
+
 import React from "react";
 import { Helmet } from "react-helmet";
+import { Link } from "react-router-dom";
 
 const Info = () => {
   return (
     <div className="info">
       <Helmet>
-        <title>Informatii Utile | Avocat Bucuresti | Cabinet de avocat si insolventa Alina Marin</title>
-        
+        <title>
+          Useful Information | Gureh & Company Advocates | Nairobi, Kenya
+        </title>
         <meta
           name="description"
-          content="Informatii utile despre cabinetul de avocatura si insolventa Alina Marin."
+          content="Find useful information about legal consultations, legal fees, property transactions, corporate services, dispute resolution and other legal matters at Gureh & Company Advocates."
+        />
+        <meta
+          name="keywords"
+          content="Legal information Kenya, legal fees Nairobi, property law Kenya, corporate law, Gureh Advocates"
         />
       </Helmet>
+
       <div>
-        <h6 className="guide-text ms-3 mt-4">INFORMATII UTILE</h6>
+        <h6 className="guide-text ms-3 mt-4">USEFUL INFORMATION</h6>
+
         <div className="container py-5">
           <div id="accordion" className="accordion">
-            {/* onorariul========== */}
+
+            {/* 1. Legal Fees */}
             <div className="accordion-item">
               <h2 className="accordion-header" id="headingOne">
                 <button
@@ -28,9 +38,10 @@ const Info = () => {
                   aria-expanded="false"
                   aria-controls="collapseOne"
                 >
-                  ONORARIUL
+                  LEGAL FEES AND PROFESSIONAL CHARGES
                 </button>
               </h2>
+
               <div
                 id="collapseOne"
                 className="accordion-collapse collapse"
@@ -38,51 +49,52 @@ const Info = () => {
                 data-bs-parent="#accordion"
               >
                 <div className="accordion-body">
-                  <h5>Principiile Generale:</h5>
+                  <h5>How Legal Fees Are Determined</h5>
+
                   <p>
-                    {" "}
-                    Onorariul avocatului se stabileste tinand cond de
-                    prevederile Statutului profesiei de avocat. Texte extrase
-                    din: Statut 2004 - Statut al profesiei de avocat, 25/09/2004
-                    Publicat in Monitorul Oficial, Partea I nr. 45 din
-                    13/01/2005 intrat in vigoare la data de 13 ianuarie 2005;
-                    Capitolul III Activitatea profesionala a avocatului;
-                    Sectiunea a 2-a Relatiile dintre avocat si client;
+                    Legal fees depend on the nature, complexity and scope of
+                    the legal services required. At Gureh & Company Advocates,
+                    professional fees are determined in accordance with the
+                    applicable laws and regulations governing advocates in
+                    Kenya.
                   </p>
-                  <h5>Onorarii pentru persoane juridice:</h5>
+
                   <p>
-                    În stabilirea onorariilor pentru persoane juridice avem în
-                    vedere, pe lângă principiile prezentate mai jos,
-                    posibilitatea de a dezvolta modalităţile de plată a
-                    onorariilor sub diferite aspecte cum sunt:
+                    Depending on the nature of the engagement, the fee
+                    arrangement may include:
                   </p>
+
                   <ul>
-                    <li>onorariul fix</li>
-                    <li>onorariul per ora</li>
-                    <li>onorariul fix de rezultat</li>
-                    <li>onorariul procentual de rezultat</li>
-                    <li>abonamentul lunar</li>
+                    <li>Fixed professional fees;</li>
+                    <li>Hourly-based fees, where appropriate;</li>
+                    <li>Fees based on the nature and scope of the transaction;</li>
+                    <li>Retainer arrangements for ongoing legal services;</li>
+                    <li>Other lawful and agreed fee arrangements.</li>
                   </ul>
-                  <h5>Onorarii pentru persoane fizice:</h5>
+
+                  <h5>Factors Considered</h5>
+
                   <p>
-                    In stabilirea onorariilor pentru persoane fizice cabinetul
-                    de avocatură promovează, în vederea stabilirii onorariului,
-                    principiul negocierii directe, principiu care are la bază
-                    urmatoarele criterii :
+                    The applicable professional fees may take into account:
                   </p>
+
                   <ul>
-                    <li>
-                      complexitatea cauzei şi nivelul de pregătire profesională
-                      al avocatului care realizează activitatea;
-                    </li>
-                    <li>urgenţa activităţii;</li>
-                    <li>cauza si posibilităţile clienţilor;</li>
-                    <li> istoricul colaborarii cu clientul.</li>
+                    <li>The nature and complexity of the matter;</li>
+                    <li>The time and work required;</li>
+                    <li>The value and importance of the subject matter;</li>
+                    <li>The level of responsibility involved;</li>
+                    <li>Applicable legal fee regulations.</li>
                   </ul>
+
+                  <p>
+                    The proposed scope of work and applicable fees will be
+                    communicated to the client before the engagement proceeds.
+                  </p>
                 </div>
               </div>
             </div>
-            {/* 2.insolventa========== */}
+
+            {/* 2. Legal Consultations */}
             <div className="accordion-item">
               <h2 className="accordion-header" id="headingTwo">
                 <button
@@ -94,9 +106,10 @@ const Info = () => {
                   aria-expanded="false"
                   aria-controls="collapseTwo"
                 >
-                  Insolventa
+                  LEGAL CONSULTATIONS
                 </button>
               </h2>
+
               <div
                 id="collapseTwo"
                 className="accordion-collapse collapse"
@@ -104,29 +117,43 @@ const Info = () => {
                 data-bs-parent="#accordion"
               >
                 <div className="accordion-body">
+                  <h5>Requesting a Consultation</h5>
+
                   <p>
-                    Insolventa este acea situatie in care societatea se afla in
-                    imposibilitatea de a-si mai plati datoriile catre diversi
-                    creditori – furnizori, ANAF sau banci.
+                    A legal consultation provides an opportunity to discuss
+                    your legal concerns, understand the available options
+                    and receive guidance on the appropriate next steps.
                   </p>
+
                   <p>
-                    Legea 85/2014 o descrie ca fiind „o stare a patrimoniului
-                    debitorului care se caracterizeaza prin insuficienta
-                    fondurilor banesti disponibile pentru plata datoriilor
-                    certe, lichide si exigibile”.{" "}
+                    Clients seeking legal assistance may contact our office
+                    by email or submit an enquiry through the website.
                   </p>
+
+                  <h5>Preparing for Your Consultation</h5>
+
                   <p>
-                    {" "}
-                    Insolventa, nu inseamna automat faliment,aceasta poate fi
-                    deschisa si in vederea reorganizarii societatii pe baza unui
-                    plan care poate conduce la redresarea afaceri si iesirea din
-                    insolventa.Doar in momentul in care reorganizarea da gres,
-                    se poate declansa falimentul.
+                    To help us understand your matter, you may be requested
+                    to provide:
+                  </p>
+
+                  <ul>
+                    <li>A brief explanation of your legal concern;</li>
+                    <li>Relevant agreements, letters or correspondence;</li>
+                    <li>Supporting documents relating to your matter;</li>
+                    <li>Any relevant dates or deadlines.</li>
+                  </ul>
+
+                  <p>
+                    The information provided will help the office assess
+                    the nature of your enquiry and determine the appropriate
+                    assistance required.
                   </p>
                 </div>
               </div>
             </div>
-            {/* 3.reorganizarea========== */}
+
+            {/* 3. Corporate and Commercial */}
             <div className="accordion-item">
               <h2 className="accordion-header" id="headingThree">
                 <button
@@ -138,9 +165,10 @@ const Info = () => {
                   aria-expanded="false"
                   aria-controls="collapseThree"
                 >
-                  Reorganizarea
+                  CORPORATE AND COMMERCIAL LAW
                 </button>
               </h2>
+
               <div
                 id="collapseThree"
                 className="accordion-collapse collapse"
@@ -148,63 +176,37 @@ const Info = () => {
                 data-bs-parent="#accordion"
               >
                 <div className="accordion-body">
+                  <h5>Legal Support for Businesses</h5>
+
                   <p>
-                    Reoganizarea societatii inseamna redresarea acesteia sub
-                    umbrela Legii Insolventei.
+                    Businesses operate within a legal and regulatory
+                    environment that requires proper documentation,
+                    compliance and effective management of legal risks.
                   </p>
 
                   <p>
-                    Scopul insolventei nu este de a ajunge la faliment si de a
-                    inchide societatea, ci de a o ajuta sa se redreseze dupa un
-                    plan stabilit. Practic, se va deschide o procedura de
-                    insolventa generala cu intentia de a reorganiza societatea
-                    dupa un plan de reorganizare. Potrivit dispozițiilor art. 5
-                    pct. 54. din Legea nr. 85/2014, reorganizarea este
-                    „procedura ce se aplica debitorului in insolventa, persoana
-                    juridica, in vederea achitarii datoriilor acestuia, conform
-                    programului de plata a creanțelor.
+                    Corporate and commercial legal matters may include:
                   </p>
 
-                  <p>
-                    Planul de reorganizare presupune intocmirea, aprobarea,
-                    confirmarea, implementarea și respectarea unui plan, care
-                    poate sa prevada:
-                  </p>
                   <ul>
-                    <li>
-                      restructurarea operaționala si/sau financiara a
-                      debitorului;
-                    </li>
-                    <li>
-                      restructurarea corporativa prin modificarea structurii de
-                      capital social;
-                    </li>
-                    <li>
-                      restrangerea activitații prin lichidarea parțiala sau
-                      totala a activului din averea debitorului;
-                    </li>
+                    <li>Company formation and business registration;</li>
+                    <li>Corporate governance and compliance;</li>
+                    <li>Commercial contracts and agreements;</li>
+                    <li>Business transactions and negotiations;</li>
+                    <li>Shareholder and partnership matters;</li>
+                    <li>Corporate restructuring and advisory services.</li>
                   </ul>
+
                   <p>
-                    Pentru aceasta procedura, importanta deosebita prezinta,
-                    pentru participanți, programul de plata a creanțelor.
-                  </p>
-                  <p>
-                    Creditorii trebuie sa cunoasca ce sume vor primi din
-                    creantele pe care le detin impotriva averii debitorului și
-                    cand li se vor plati pentru a‑si face propria analiza
-                    economica.
-                  </p>
-                  <p>
-                    Prin pct. 53. din art. 5 se definește programul de plata a
-                    creanțelor ca fiind „graficul de achitare a acestora
-                    mentionat in planul de reorganizare. Doar in cazul in care
-                    acest plan de reorganizare si salvare a societatii esueaza,
-                    se va trece la procedura de faliment.
+                    Proper legal guidance can help businesses understand
+                    their obligations, manage contractual relationships
+                    and address potential legal risks.
                   </p>
                 </div>
               </div>
             </div>
-            {/* 4.falimentul========== */}
+
+            {/* 4. Conveyancing */}
             <div className="accordion-item">
               <h2 className="accordion-header" id="headingFour">
                 <button
@@ -216,9 +218,10 @@ const Info = () => {
                   aria-expanded="false"
                   aria-controls="collapseFour"
                 >
-                  Falimentul
+                  CONVEYANCING AND REAL ESTATE
                 </button>
               </h2>
+
               <div
                 id="collapseFour"
                 className="accordion-collapse collapse"
@@ -226,40 +229,38 @@ const Info = () => {
                 data-bs-parent="#accordion"
               >
                 <div className="accordion-body">
+                  <h5>Property Transactions</h5>
+
                   <p>
-                    Falimentul intervine ca o ultima solutie atunci cand
-                    redresarea si planul de reorganizare nu mai sunt posibile.
+                    Buying, selling, transferring or leasing property
+                    involves legal documentation and procedures that
+                    should be carefully reviewed before a transaction
+                    is completed.
                   </p>
+
                   <p>
-                    Falimentul este a doua etapa a procedurii de insolventa care
-                    se aplica debitorului in vederea lichidarii averii acestuia
-                    pentru acoperirea pasivului, urmata de radierea debitorului
-                    din registrul in care este inmatriculat.
+                    Property-related legal matters may involve:
                   </p>
-                  <p>
-                    Daca se constata ca nu exista bunuri in patrimoniul
-                    debitorului sau ca acestea sunt insuficiente pentru a
-                    acoperi cheltuielile administrative, se poate da o hotarare
-                    prin care se dispune radierea societatii.
-                  </p>
-                  <p>
-                    Prin hotararea prin care se decide intrarea in faliment,
-                    judecatorul-sindic va pronunta dizolvarea debitorului
-                    persoana juridica si va dispune:
-                  </p>
+
                   <ul>
-                    <li>Ridicarea dreptului de administrare al debitorului;</li>
-                    <li>
-                      Desemnarea unui lichidator juridic in cazul procedurii
-                      generale;
-                    </li>
-                    <li>Lichidarea bunurilor din averea firmei;</li>
-                    <li>Radierea societatii.</li>
+                    <li>Sale and purchase agreements;</li>
+                    <li>Property ownership and title searches;</li>
+                    <li>Land transfers and registration;</li>
+                    <li>Lease agreements and tenancy matters;</li>
+                    <li>Property due diligence;</li>
+                    <li>Landlord and tenant disputes.</li>
                   </ul>
+
+                  <p>
+                    Clients are encouraged to seek appropriate legal
+                    assistance before signing property agreements or
+                    making significant payments towards a transaction.
+                  </p>
                 </div>
               </div>
             </div>
-            {/* 5.dizolvarea========== */}
+
+            {/* 5. Dispute Resolution */}
             <div className="accordion-item">
               <h2 className="accordion-header" id="headingFive">
                 <button
@@ -271,9 +272,10 @@ const Info = () => {
                   aria-expanded="false"
                   aria-controls="collapseFive"
                 >
-                  Dizolvarea
+                  CIVIL LITIGATION AND DISPUTE RESOLUTION
                 </button>
               </h2>
+
               <div
                 id="collapseFive"
                 className="accordion-collapse collapse"
@@ -281,16 +283,38 @@ const Info = () => {
                 data-bs-parent="#accordion"
               >
                 <div className="accordion-body">
+                  <h5>Understanding Legal Disputes</h5>
+
                   <p>
-                    Inseamna incetarea a activității societatii comerciale,
-                    adica firma nu mai poate emite facturi pentru activitati
-                    prevazute în obiectului de activitate, ci se pregateste doar
-                    pentru lichidarea patrimoniului
+                    Legal disputes may arise from contractual relationships,
+                    property transactions, business dealings and other
+                    personal or commercial matters.
+                  </p>
+
+                  <p>
+                    Depending on the circumstances, dispute resolution
+                    may involve:
+                  </p>
+
+                  <ul>
+                    <li>Negotiation between the parties;</li>
+                    <li>Mediation and alternative dispute resolution;</li>
+                    <li>Preparation and review of legal documents;</li>
+                    <li>Court proceedings and litigation;</li>
+                    <li>Enforcement of legal rights and court orders.</li>
+                  </ul>
+
+                  <p>
+                    The appropriate approach depends on the facts,
+                    applicable law and objectives of the parties involved.
+                    Early legal guidance may help clarify available
+                    options and relevant deadlines.
                   </p>
                 </div>
               </div>
             </div>
-            {/* 6.lichidarea========== */}
+
+            {/* 6. Family Law */}
             <div className="accordion-item">
               <h2 className="accordion-header" id="headingSix">
                 <button
@@ -302,9 +326,10 @@ const Info = () => {
                   aria-expanded="false"
                   aria-controls="collapseSix"
                 >
-                  Lichidarea
+                  FAMILY LAW
                 </button>
               </h2>
+
               <div
                 id="collapseSix"
                 className="accordion-collapse collapse"
@@ -312,21 +337,37 @@ const Info = () => {
                 data-bs-parent="#accordion"
               >
                 <div className="accordion-body">
+                  <h5>Legal Matters Relating to Families</h5>
+
                   <p>
-                    Lichidarea unei firme reprezinta totalitatea operatiunilor
-                    care au ca scop finalizarea operatiunilor comerciale aflate
-                    în curs la data dizolvarii societatii, transformarea
-                    bunurilor societatii in lichiditati, plata datoriilor
-                    acesteia, precum si impartirea activului net intre asociati.
-                    Dupa ramanerea definitiva a hotararii judecatoreşti de
-                    dizolvare, Oficiul National al Registrului Comertului, la
-                    cererea societatii, numeste, un lichidator judiciar inscris
-                    in Tabloul practicienilor in insolventa.
+                    Family-related legal matters often require careful
+                    consideration, confidentiality and an understanding
+                    of the rights and responsibilities of the parties.
+                  </p>
+
+                  <p>
+                    These matters may include:
+                  </p>
+
+                  <ul>
+                    <li>Marriage and matrimonial matters;</li>
+                    <li>Divorce and separation proceedings;</li>
+                    <li>Child custody and parental responsibility;</li>
+                    <li>Maintenance and financial support;</li>
+                    <li>Division of matrimonial property;</li>
+                    <li>Family-related dispute resolution.</li>
+                  </ul>
+
+                  <p>
+                    Each family matter is different and should be
+                    considered according to its individual circumstances
+                    and the applicable laws of Kenya.
                   </p>
                 </div>
               </div>
             </div>
-            {/* 7.radierea========== */}
+
+            {/* 7. Succession and Probate */}
             <div className="accordion-item">
               <h2 className="accordion-header" id="headingSeven">
                 <button
@@ -338,9 +379,10 @@ const Info = () => {
                   aria-expanded="false"
                   aria-controls="collapseSeven"
                 >
-                  Radierea
+                  SUCCESSION AND PROBATE
                 </button>
               </h2>
+
               <div
                 id="collapseSeven"
                 className="accordion-collapse collapse"
@@ -348,17 +390,39 @@ const Info = () => {
                 data-bs-parent="#accordion"
               >
                 <div className="accordion-body">
+                  <h5>Estate Administration</h5>
+
                   <p>
-                    Radierea presupune incetarea deplina a capacitatii de
-                    folosinta a societatii comerciale. Un aspect de retinut, in
-                    cazul radierii, este ca aceasta nu presupune eliminarea
-                    inregistrarii anterioare, ci doar consemnarea incetarii
-                    activitatii sale.
+                    Succession concerns the legal process of dealing
+                    with a person's estate following their death.
+                    It involves identifying estate assets, determining
+                    beneficiaries and administering the estate in
+                    accordance with applicable law.
+                  </p>
+
+                  <p>
+                    Succession and probate matters may involve:
+                  </p>
+
+                  <ul>
+                    <li>Preparation and review of wills;</li>
+                    <li>Applications for grants of representation;</li>
+                    <li>Probate and letters of administration;</li>
+                    <li>Estate administration and distribution;</li>
+                    <li>Inheritance and beneficiary disputes;</li>
+                    <li>Transmission of inherited property.</li>
+                  </ul>
+
+                  <p>
+                    Proper documentation and compliance with the relevant
+                    legal procedures are important when administering
+                    an estate.
                   </p>
                 </div>
               </div>
             </div>
-            {/* 8.fuziunea========== */}
+
+            {/* 8. Employment and Labour */}
             <div className="accordion-item">
               <h2 className="accordion-header" id="headingEight">
                 <button
@@ -370,9 +434,10 @@ const Info = () => {
                   aria-expanded="false"
                   aria-controls="collapseEight"
                 >
-                  Fuziunea
+                  EMPLOYMENT AND LABOUR LAW
                 </button>
               </h2>
+
               <div
                 id="collapseEight"
                 className="accordion-collapse collapse"
@@ -380,16 +445,38 @@ const Info = () => {
                 data-bs-parent="#accordion"
               >
                 <div className="accordion-body">
+                  <h5>Workplace Legal Matters</h5>
+
                   <p>
-                    Fuziunea este operatia prin care una sau mai multe societati
-                    sunt dizolvate fara a intra în lichidare si transfera
-                    totalitatea patrimoniului lor unei alte societati in
-                    schimbul repartizarii catre actionarii societatii.
+                    Employment relationships involve legal rights and
+                    obligations for both employers and employees.
+                    Understanding these responsibilities is important
+                    in maintaining fair and lawful workplace practices.
+                  </p>
+
+                  <p>
+                    Employment-related legal matters may include:
+                  </p>
+
+                  <ul>
+                    <li>Employment contracts and workplace policies;</li>
+                    <li>Termination and redundancy matters;</li>
+                    <li>Unfair dismissal disputes;</li>
+                    <li>Workplace disciplinary proceedings;</li>
+                    <li>Employment benefits and contractual obligations;</li>
+                    <li>Employment dispute resolution.</li>
+                  </ul>
+
+                  <p>
+                    Employers and employees should seek appropriate
+                    guidance when dealing with employment disputes
+                    or interpreting their legal obligations.
                   </p>
                 </div>
               </div>
             </div>
-            {/* 9.divizarea========== */}
+
+            {/* 9. Immigration */}
             <div className="accordion-item">
               <h2 className="accordion-header" id="headingNine">
                 <button
@@ -401,9 +488,10 @@ const Info = () => {
                   aria-expanded="false"
                   aria-controls="collapseNine"
                 >
-                  Divizarea
+                  IMMIGRATION LAW
                 </button>
               </h2>
+
               <div
                 id="collapseNine"
                 className="accordion-collapse collapse"
@@ -411,43 +499,52 @@ const Info = () => {
                 data-bs-parent="#accordion"
               >
                 <div className="accordion-body">
+                  <h5>Immigration and Residency Matters</h5>
+
                   <p>
-                    Divizarea este operatia prin care o societate, dupa ce este
-                    dizolvata fara a intra în lichidare, transfera mai multor
-                    societati totalitatea patrimoniului sau, in schimbul
-                    repartizarii catre actionarii societatii divizate de actiuni
-                    la societatile beneficiare.
+                    Immigration matters involve legal requirements
+                    governing entry, residence and employment of
+                    foreign nationals in Kenya.
                   </p>
-                  <h5>Etapele procesului de Fuziune sau Divizare:</h5>
-                  <h6>Etapa 1</h6>
+
+                  <p>
+                    Depending on the circumstances, immigration-related
+                    assistance may involve:
+                  </p>
+
                   <ul>
-                    <li>
-                      Depunerea proiectului de fuziune și hotararea adunarii
-                      generale a societatii participante la fuziune ( prin care
-                      se renunță la examinarea proiectului){" "}
-                    </li>
+                    <li>Work permit applications;</li>
+                    <li>Residence permit matters;</li>
+                    <li>Special passes and related applications;</li>
+                    <li>Immigration compliance;</li>
+                    <li>Review of immigration documentation;</li>
+                    <li>General immigration legal advisory.</li>
                   </ul>
-                  <h6>Etapa 2</h6>
-                  <ul>
-                    <li>
-                      Hotararile adunarilor generale ale asociatilor fiecareia
-                      din societatile participante privind aprobarea fuziunii
-                    </li>
-                    <li>
-                      Actul constitutiv al societatii absorbante actualizat
-                      conform modificarilor intervenite
-                    </li>
-                    <li>
-                      Dovada publicarii in Monitorul Oficial al Proiectului de
-                      fuziune.
-                    </li>
-                    <li>Situatia financiara de fuziune</li>
-                    <li>Informatii din cazierul fiscal </li>
-                  </ul>
+
+                  <p>
+                    Immigration requirements may vary depending on
+                    nationality, purpose of stay and the relevant
+                    immigration category.
+                  </p>
                 </div>
               </div>
             </div>
+
           </div>
+
+          {/* Contact CTA */}
+          <div className="text-center mt-5">
+            <h4>Need Legal Assistance?</h4>
+            <p>
+              Contact Gureh & Company Advocates to discuss your
+              legal requirements and arrange a consultation.
+            </p>
+
+            <Link to="/contact" className="btn">
+              Contact Our Office
+            </Link>
+          </div>
+
         </div>
       </div>
     </div>

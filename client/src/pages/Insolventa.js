@@ -1,3 +1,4 @@
+
 import React from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet";
@@ -8,108 +9,167 @@ const Insolventa = () => {
       <div className="insolventa-page">
         <Helmet>
           <title>
-            Servicii de Insolventa | Avocat Bucuresti | Cabinet de avocat si
-            insolventa Alina Marin
+            Corporate & Commercial Legal Services | Gureh & Company Advocates
           </title>
-          
+
           <meta
             name="description"
-            content="Oferim servicii de consultanță și reprezentare în procedurile de insolvență, inclusiv lichidare judiciara, redactare de cereri de deschidere a procedurii de insolventa, analiză a societatilor debitoare, infiintare societati, recuperare de creante, consultanta juridica și asistenta în aplicarea și executarea reglementarilor legale."
+            content="Gureh & Company Advocates provides corporate and commercial legal services in Kenya, including company formation, corporate governance, commercial contracts, business restructuring, debt recovery and legal advisory."
+          />
+
+          <meta
+            name="keywords"
+            content="Corporate lawyers Nairobi, commercial law Kenya, company registration Kenya, business legal advisory, debt recovery lawyers Nairobi, Gureh Advocates"
           />
         </Helmet>
+
         <div>
-          <h6 className="guide-text ms-3 mt-4">SERVICII DE INSOLVENTA</h6>
+          <h6 className="guide-text ms-3 mt-4">
+            CORPORATE & COMMERCIAL SERVICES
+          </h6>
+
           <div className="container py-5">
             <h5 className="fw-bold text-center pb-1">
-              Servicii de consultanță și reprezentare în insolvență
+              Corporate & Commercial Legal Services
             </h5>
+
             <h6 className="fw-bold subtitle lh-lg text-center px-5 pb-5">
-              Oferim asistență specializată în procedurile de insolvență, de la
-              evaluarea opțiunilor disponibile și până la finalizarea procesului
+              Practical legal guidance for businesses, companies,
+              entrepreneurs and investors. We assist with business
+              transactions, corporate matters, contractual obligations
+              and legal compliance.
             </h6>
 
             <div className="card">
               <div className="insolvency card-img-top2"></div>
+
               <div className="card-body">
                 <div className="card-text text-white py-5">
                   <ul className="my-list pt-3">
-                    <li>Lichidare judiciara / procedura falimentului;</li>
-                    <br></br>
+
                     <li>
-                      Redactare actiuni avand ca obiect cereri de deschidere a
-                      procedurii de insolventa si reprezentarea clientului in
-                      fata instantelor de judecata, pentru debitorii
-                      comunicati/aprobat de UAT;
+                      <strong>Company Formation and Registration</strong>
+                      <br />
+                      Legal assistance with company incorporation,
+                      business registration, preparation of incorporation
+                      documents and related corporate formalities.
                     </li>
-                    <br></br>
+
+                    <br />
+
                     <li>
-                      Intocmirea unei situatii de analiză a societatilor
-                      debitoare prin verificare recom si buletinul procedurilor
-                      de insolventa (exista abonament BPI), scopul verificarii
-                      fiind de a identifica societatile care au intrat in
-                      procedura insolventei.
+                      <strong>Corporate Governance and Compliance</strong>
+                      <br />
+                      Guidance on corporate governance, statutory
+                      obligations, company records, resolutions and
+                      regulatory compliance.
                     </li>
-                    <br></br>
-                    <li>Infiintare Societati, filiale, puncte de lucru.</li>
-                    <br></br>
+
+                    <br />
+
                     <li>
-                      Modificarea capitalului social, conversia creantelor in
-                      actiuni, analiza cerintelor legale privind fuziunea,
-                      desfiintarea, divizarea, dizolvarea societatilor;
+                      <strong>Business Restructuring and Reorganisation</strong>
+                      <br />
+                      Legal advisory on corporate restructuring,
+                      changes in shareholding, capital restructuring,
+                      mergers, acquisitions and business reorganisation.
                     </li>
-                    <br></br>
+
+                    <br />
+
                     <li>
-                      Contracte comerciale si rezolvarea tuturor problemelor
-                      contractuale
+                      <strong>Commercial Contracts and Agreements</strong>
+                      <br />
+                      Drafting, reviewing and advising on commercial
+                      contracts, partnership agreements, service
+                      agreements, supply agreements and other
+                      business-related documents.
                     </li>
-                    <br></br>
+
+                    <br />
+
                     <li>
-                      Recuperarea de creante:
-                      <br></br>Notificari, Somatii de plata, Cerere cu valoare
-                      redusa
-                      <br></br>Declaratii de creanta
-                      <br></br>Reprezentarea clientilor atat in fata instantelor
-                      de judecata de drept comun, cat si in fata instantelor
-                      specializate
+                      <strong>Debt Recovery and Credit Management</strong>
+                      <br />
+                      Legal assistance in the recovery of outstanding
+                      debts through demand letters, payment negotiations,
+                      appropriate court proceedings and enforcement
+                      processes where applicable.
                     </li>
-                    <br></br>
+
+                    <br />
+
                     <li>
-                      Intocmire de rapoarte lunare privind activitatea
-                      desfasurata
+                      <strong>Corporate and Commercial Disputes</strong>
+                      <br />
+                      Legal advice and representation in disputes
+                      involving contractual obligations, shareholders,
+                      partnerships, commercial transactions and
+                      business relationships.
                     </li>
-                    <br></br>
+
+                    <br />
+
                     <li>
-                      Analiza, intocmire si avizare raspunsuri catre petenti.
+                      <strong>Company Resolutions and Documentation</strong>
+                      <br />
+                      Preparation and review of board resolutions,
+                      shareholder resolutions, corporate notices,
+                      company agreements and other corporate documents.
                     </li>
-                    <br></br>
+
+                    <br />
+
                     <li>
-                      Analiza, intocmire si avizare notificari/adrese catre
-                      persoane fizice/persoane juridice.
+                      <strong>Legal Notices and Correspondence</strong>
+                      <br />
+                      Drafting and reviewing formal legal notices,
+                      demand letters, responses, correspondence and
+                      other legal communications for individuals
+                      and businesses.
                     </li>
-                    <br></br>
+
+                    <br />
+
                     <li>
-                      Analiza si avizare de alte acte juridice cu conotatie
-                      juridica.
+                      <strong>Business Transactions and Negotiations</strong>
+                      <br />
+                      Legal support in commercial transactions,
+                      negotiations, contractual arrangements and
+                      business dealings.
                     </li>
-                    <br></br>
+
+                    <br />
+
                     <li>
-                      Redactare de cereri precum si orice alte documente
-                      specifice activitatii avocatului.
+                      <strong>Insolvency and Business Recovery Advisory</strong>
+                      <br />
+                      Legal guidance on applicable insolvency,
+                      restructuring and business recovery options,
+                      subject to the relevant laws and circumstances
+                      of each matter.
                     </li>
-                    <br></br>
+
+                    <br />
+
                     <li>
-                      Consultanta si asistenta juridica privitoare la modul de
-                      aplicare si executare a reglementarilor legale .
+                      <strong>General Corporate Legal Advisory</strong>
+                      <br />
+                      Ongoing legal guidance on business operations,
+                      corporate obligations, commercial risks and
+                      the application of relevant laws and regulations.
                     </li>
+
                   </ul>
                 </div>
+
                 <Link to="/contact" className="link">
                   <button
                     className="btn btn-outline-dark my-4"
                     type="button"
-                    aria-label="Cere o evaluare"
+                    aria-label="Request a consultation"
                   >
-                    Cere o evaluare
+                    Request a Consultation
                   </button>
                 </Link>
               </div>
