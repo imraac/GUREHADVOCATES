@@ -19,8 +19,7 @@ const TopBanner = () => {
               className="banner-icon pe-2"
               size="1x"
             />
-            Rehema House, 7th Floor, Nairobi, Kenya
-          </div>
+Eco bank towers muindi mbingu street,11th floor          </div>
 
           {/* Email Address */}
           <div className="col col-md-6 col-sm-12 text-center mb-md-0">
@@ -33,7 +32,7 @@ const TopBanner = () => {
               href="mailto:asha@gurehadvocates.com"
               className="text-decoration-none"
             >
-              asha@gurehadvocates.com
+              info@gurehadvocates.com
             </a>
           </div>
 

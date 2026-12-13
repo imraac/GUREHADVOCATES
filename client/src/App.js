@@ -17,11 +17,14 @@ function App() {
         <BrowserRouter>
           <Helmet>
             <title>
-              Cabinet de Avocatură și Insolvență în București | Alina Marin
+              GUREH & COMPANY ADVOCATES
+
             </title>
             <meta
               name="description"
-              content="Cabinet de avocatură și insolvență condus de Alina Marin. Consultanță, asistență și reprezentare pentru probleme juridice și de insolvență. Contactați-ne pentru soluții profesioniste."
+              content="Whether you are a business seeking legal advisory, an investor navigating a property transaction, or an individual requiring legal representation, Gureh & Company Advocates is ready to assist.
+
+"
             />
           </Helmet>
           <Navbar />

@@ -13,6 +13,12 @@ import {
 } from "@fortawesome/free-solid-svg-icons";
 
 export const Contact = () => {
+  const officeAddress =
+    "Eco Bank Towers, 11th Floor, Muindi Mbingu Street, Nairobi, Kenya";
+
+  const mapUrl =
+    "https://www.google.com/maps/search/?api=1&query=Eco+Bank+Towers%2C+Muindi+Mbingu+Street%2C+Nairobi%2C+Kenya";
+
   return (
     <div className="contact-page">
 
@@ -23,7 +29,7 @@ export const Contact = () => {
 
         <meta
           name="description"
-          content="Contact Gureh & Company Advocates in Nairobi, Kenya, for professional legal advice, consultation and representation. Visit our offices at Rehema House, 7th Floor, or email asha@gurehadvocates.com."
+          content="Contact Gureh & Company Advocates in Nairobi, Kenya, for professional legal advice, consultation and representation. Visit our offices at Eco Bank Towers, 11th Floor, Muindi Mbingu Street, Nairobi."
         />
 
         <meta
@@ -34,12 +40,9 @@ export const Contact = () => {
 
       <section>
 
-        {/* PAGE HEADING */}
-
         <h6 className="guide-text ms-3 mt-4">
           GET IN TOUCH
         </h6>
-
 
         {/* CONTACT INFORMATION */}
 
@@ -56,21 +59,21 @@ export const Contact = () => {
                 <div className="contact-inner">
 
                   <div className="info-i">
-                    <span>
-                      <FontAwesomeIcon
-                        icon={faLocationDot}
-                        size="2x"
-                        className="law-icon pb-3"
-                      />
-                    </span>
+                    <FontAwesomeIcon
+                      icon={faLocationDot}
+                      size="2x"
+                      className="law-icon pb-3"
+                    />
                   </div>
 
                   <h5>Our Office</h5>
 
                   <p>
-                    Rehema House,
+                    Eco Bank Towers,
                     <br />
-                    7th Floor,
+                    11th Floor,
+                    <br />
+                    Muindi Mbingu Street,
                     <br />
                     Nairobi, Kenya.
                   </p>
@@ -79,7 +82,6 @@ export const Contact = () => {
 
               </div>
 
-
               {/* WORKING HOURS */}
 
               <div className="col-lg-3 col-md-6 col-12 border-end border-1">
@@ -87,13 +89,11 @@ export const Contact = () => {
                 <div className="contact-inner">
 
                   <div className="info-i">
-                    <span>
-                      <FontAwesomeIcon
-                        icon={faClock}
-                        size="2x"
-                        className="law-icon pb-3"
-                      />
-                    </span>
+                    <FontAwesomeIcon
+                      icon={faClock}
+                      size="2x"
+                      className="law-icon pb-3"
+                    />
                   </div>
 
                   <h5>Office Hours</h5>
@@ -108,7 +108,6 @@ export const Contact = () => {
 
               </div>
 
-
               {/* EMAIL */}
 
               <div className="col-lg-3 col-md-6 col-12 border-end border-1">
@@ -116,27 +115,24 @@ export const Contact = () => {
                 <div className="contact-inner">
 
                   <div className="info-i">
-                    <span>
-                      <FontAwesomeIcon
-                        icon={faEnvelope}
-                        size="2x"
-                        className="law-icon pb-3"
-                      />
-                    </span>
+                    <FontAwesomeIcon
+                      icon={faEnvelope}
+                      size="2x"
+                      className="law-icon pb-3"
+                    />
                   </div>
 
                   <h5>Email Us</h5>
 
                   <p>
-                    <a href="mailto:asha@gurehadvocates.com">
-                      asha@gurehadvocates.com
+                    <a href="mailto:info@gurehadvocates.com">
+                      info@gurehadvocates.com
                     </a>
                   </p>
 
                 </div>
 
               </div>
-
 
               {/* PHONE */}
 
@@ -145,13 +141,11 @@ export const Contact = () => {
                 <div className="contact-inner">
 
                   <div className="info-i">
-                    <span>
-                      <FontAwesomeIcon
-                        icon={faPhone}
-                        size="2x"
-                        className="law-icon pb-3"
-                      />
-                    </span>
+                    <FontAwesomeIcon
+                      icon={faPhone}
+                      size="2x"
+                      className="law-icon pb-3"
+                    />
                   </div>
 
                   <h5>Call Us</h5>
@@ -172,13 +166,11 @@ export const Contact = () => {
 
         </div>
 
-
         {/* CONTACT FORM AND INTRODUCTION */}
 
         <div className="container-lg">
 
           <div className="row g-5">
-
 
             {/* CONTACT TEXT */}
 
@@ -214,7 +206,6 @@ export const Contact = () => {
                   confidentiality and effective client service.
                 </p>
 
-
                 {/* OFFICE ADDRESS */}
 
                 <div className="mt-4">
@@ -226,13 +217,14 @@ export const Contact = () => {
                   <p>
                     Gureh & Company Advocates
                     <br />
-                    Rehema House, 7th Floor
+                    Eco Bank Towers, 11th Floor
+                    <br />
+                    Muindi Mbingu Street,
                     <br />
                     Nairobi, Kenya.
                   </p>
 
                 </div>
-
 
                 {/* EMAIL */}
 
@@ -243,22 +235,21 @@ export const Contact = () => {
                   </h6>
 
                   <p>
-                    <a href="mailto:asha@gurehadvocates.com">
-                      asha@gurehadvocates.com
+                    <a href="mailto:info@gurehadvocates.com">
+                      info@gurehadvocates.com
                     </a>
                   </p>
 
                 </div>
-
 
                 {/* MAP LINK */}
 
                 <div className="mt-2">
 
                   <a
-                    href="https://www.google.com/maps/search/?api=1&query=Rehema+House+Nairobi+Kenya"
+                    href={mapUrl}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                   >
                     <FontAwesomeIcon
                       icon={faLocationDot}
@@ -274,7 +265,6 @@ export const Contact = () => {
 
             </div>
 
-
             {/* CONTACT FORM */}
 
             <div className="col-sm-6">
@@ -286,7 +276,6 @@ export const Contact = () => {
           </div>
 
         </div>
-
 
         {/* GOOGLE MAP */}
 
@@ -300,7 +289,7 @@ export const Contact = () => {
 
             <iframe
               title="Gureh and Company Advocates Office Location"
-              src="https://www.google.com/maps?q=Rehema+House,+Nairobi,+Kenya&output=embed"
+              src="https://maps.google.com/maps?q=Eco%20Bank%20Towers%2C%20Muindi%20Mbingu%20Street%2C%20Nairobi%2C%20Kenya&output=embed"
               width="100%"
               height="450"
               style={{ border: 0 }}
@@ -312,7 +301,6 @@ export const Contact = () => {
           </div>
 
         </div>
-
 
       </section>
 

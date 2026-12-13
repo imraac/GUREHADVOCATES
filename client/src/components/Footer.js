@@ -19,16 +19,10 @@ const Footer = () => {
             {/* Logo Section */}
             <div className="col-md-4 ps-4 mx-auto text-center">
               <span>
-                <img
-                  src="/assets/gurehadvocates.png"
-                  className="img-fluid logo-image me-1"
-                  alt="Gureh and Company Advocates logo"
-                  width="50"
-                  height="50"
-                />
+       
 
                 <img
-                  src="/assets/component.png"
+                  src="assets/gurehadvocate.png"
                   className="img-fluid px-0 logo-text"
                   alt="Gureh and Company Advocates"
                   width="150"
@@ -60,7 +54,7 @@ const Footer = () => {
                     href="mailto:asha@gurehadvocates.com"
                     className="fw-light px-2 text-decoration-none"
                   >
-                    asha@gurehadvocates.com
+                    info@gurehadvocates.com
                   </a>
                 </span>
               </div>
@@ -72,7 +66,7 @@ const Footer = () => {
                     className="contact-icon"
                   />
                   <span className="px-2 fw-light">
-                    Rehema House, 7th Floor,
+                    Eco bank towers muindi mbingu street,11th floor
                     <br />
                     Nairobi, Kenya
                   </span>
@@ -138,7 +132,7 @@ const Footer = () => {
         headerCaption="Typically replies within 24 hours"
         iconSize="50"
         iconColor="#ffffff"
-        iconBgColor="#B69A63"
+        iconBgColor="#73e70e"
       />
     </>
   );

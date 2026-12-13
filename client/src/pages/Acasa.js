@@ -572,7 +572,7 @@ const Acasa = () => {
             <p>
               <strong>Email:</strong>{" "}
               <a href="mailto:asha@gurehadvocates.com">
-                asha@gurehadvocates.com
+                info@gurehadvocates.com
               </a>
             </p>
 
